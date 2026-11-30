@@ -1,0 +1,129 @@
+.navbar-zone {
+    height: 100px;
+}
+
+.navbar-banner {
+    transform: translateY(-120%);
+    opacity: 0;
+    transition: transform 0.5s ease,
+                opacity 0.5s ease;
+}
+
+.navbar-banner.visible {
+    transform: translateY(0);
+    opacity: 1;
+}
+#home h2,
+#home p {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: opacity 1s ease,
+                transform 1s ease;
+}
+
+#home .photo-profil {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 1s ease,
+                transform 1s ease;
+}
+
+/* Apparition des textes */
+#home h2.apparition,
+#home p.apparition {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Apparition de la photo */
+#home .photo-profil.apparition {
+    opacity: 1;
+    transform: scale(1);
+}
+
+#about h1,
+#about .about-text h2,
+#about .about-text p,
+#about .about-text .row.g-3 {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: opacity 1s ease,
+                transform 1s ease;
+}
+
+#about .apparition {
+    opacity: 1 !important;
+    transform: translateX(0) !important;
+}
+#services .card,
+#portfolio .card {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 1s ease,
+                transform 1s ease;
+}
+
+#services .card.apparition,
+#portfolio .card.apparition {
+    opacity: 1;
+    transform: scale(1);
+}
+/* Animation du titre */
+#contact h1 {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: opacity 1s ease,
+                transform 1s ease;
+}
+
+/* Animation de la carte et du formulaire */
+#contact .col-lg-6 {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 1s ease,
+                transform 1s ease;
+}
+
+/* Apparition du titre */
+#contact h1.apparition {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Apparition de la carte et du formulaire */
+#contact .col-lg-6.apparition {
+    opacity: 1;
+    transform: scale(1);
+}
+/* Animation des icônes */
+#footer .social-icons a {
+    display: inline-block;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+/* Animation de la ligne de séparation */
+#footer .footer-divider {
+    opacity: 0;
+    transform: scaleX(0);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+/* Animation du copyright */
+#footer .copyright {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+/* Apparition des éléments */
+#footer .social-icons a.apparition,
+#footer .footer-divider.apparition,
+#footer .copyright.apparition {
+    opacity: 1;
+    transform: none;
+}
